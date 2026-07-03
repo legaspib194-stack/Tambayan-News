@@ -1,0 +1,26 @@
+{
+  "name": "tambayan-news",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tambayan News \u2014 a Philippines/SEA-focused trending news aggregator that drives readers into a Facebook community.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "rss-parser": "3.13.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "10.4.19",
+    "postcss": "8.4.38",
+    "tailwindcss": "3.4.4"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  }
+}

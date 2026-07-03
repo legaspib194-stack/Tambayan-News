@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-sand text-ink font-body antialiased;
+  }
+  h1, h2, h3 {
+    @apply font-display;
+  }
+  a:focus-visible,
+  button:focus-visible {
+    outline: 3px solid #146B65;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.jeepney-divider {
+  height: 8px;
+  width: 100%;
+  background-image: repeating-linear-gradient(
+    90deg,
+    #ff5a45 0,
+    #ff5a45 40px,
+    #f4a300 40px,
+    #f4a300 80px,
+    #146b65 80px,
+    #146b65 120px,
+    #faf3e7 120px,
+    #faf3e7 160px
+  );
+}
